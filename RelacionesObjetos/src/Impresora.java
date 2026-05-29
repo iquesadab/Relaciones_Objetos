@@ -1,5 +1,7 @@
 public class Impresora {
 
+    // DEPENDENCIA
+
     //Atributos
     private String documento;
 

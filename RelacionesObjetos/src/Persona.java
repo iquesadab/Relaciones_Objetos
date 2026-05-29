@@ -2,10 +2,14 @@ public class Persona {
 
     // Atributos
     private String nombre;
+    private Vehiculo vehiculo;
+    private HuellaDigital huellaDigital;
 
     // Constructor
-    public Persona(String nombre) {
+    public Persona(String nombre, Vehiculo vehiculo, HuellaDigital huellaDigital) {
         this.nombre = nombre;
+        this.vehiculo = vehiculo;
+        this.huellaDigital = huellaDigital;
     }
 
     //Getters y Setters
@@ -24,4 +28,17 @@ public class Persona {
         impresoraTemp.imprimirDocumento(documento);
         System.out.println("La persona " + nombre + " está imprimiendo el documento de: " + impresoraTemp.getDocumento());
     }
+    // Relacion de Agregacion
+    public void informacionVehiculo(){
+        System.out.println("Nombre: " + nombre);
+        System.out.println("Vehículo: " + vehiculo.getPlaca());
+    }
+
+    //Relacion de composicion
+    public void mostrarInformacion() {
+        System.out.println("Nombre: " + nombre);
+        System.out.println("Huella Digital: " + huellaDigital.getCodigo());
+    }
+
+
 }
